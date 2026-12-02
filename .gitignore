@@ -1,0 +1,32 @@
+# Local credentials and session state
+config.json
+config.*.json
+!/config.example.json
+.env
+.env.*
+.whucs/
+cookies*.json
+state.json
+
+# Coursework, reports, and platform captures
+/labs/
+/output/
+/tmp/
+/investigation/
+/docs/LABS.md
+/实验报告-latex模板.zip
+.ipynb_checkpoints/
+
+# Python environments, builds, and tool caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+*.log
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+.DS_Store
